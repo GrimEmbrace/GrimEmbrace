@@ -1,6 +1,4 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GrimEmbrace&label=THE AUDIENCE&color=00C853&style=flat-square" />
-</p>
 
 <p align="center">
   <img width="130" height="130" alt="veeicon" src="https://github.com/user-attachments/assets/a00c33ae-fefe-4066-b6df-15fa6a11b5bb" />
