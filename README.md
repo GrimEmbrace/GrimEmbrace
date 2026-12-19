@@ -40,7 +40,7 @@
 
 𓂃 DO NOT copy my skins, if you want to take inspo PLEASE message me first please and thank you
 
-𓂃 i yume/selfship with The Celestial (Nullscape) and Vee ( DW) selective sharing doubles iwc
+𓂃 i yume/selfship withVee ( DW), non sharing
 
 <img align="right" width="180" alt="awwww" src="https://github.com/user-attachments/assets/3baee16f-61c3-4343-a8a3-9a5b48b2fd19" />
 
