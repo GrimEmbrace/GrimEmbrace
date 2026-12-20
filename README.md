@@ -47,7 +47,7 @@
 𓂃 Please check my pronouns page for more! it has most of the important information on there 
 
 
-𓂃 I am pony towns The Celestial (Nullscape)! thank you all for nominating me <3
+𓂃 I am pony towns The Celestial (Nullscape)! thank you all for nominating me <3 || Vee's yumeshipper on pt-everypony :D
 
 
 𓂃 Alts : DoomInBloom + Beatzpurminote
