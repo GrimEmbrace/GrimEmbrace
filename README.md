@@ -52,6 +52,8 @@
 
 𓂃 Alts : DoomInBloom + Beatzpurminote
 
+𓂃 Gift me vee cosplays and i'll love you forever heart emoji
+
 <img width="963" height="67" alt="divider one" src="https://github.com/user-attachments/assets/0457571c-6168-46e3-aeaf-ff009e3a0804" />
 
 <p align="center">
